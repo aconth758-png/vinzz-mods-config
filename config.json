@@ -1,0 +1,60 @@
+{
+    "success": true,
+    "expired": false,
+    "data": {
+        "expiry_enabled": true,
+        "expiry_date": "2025-10-28T00:00",
+        "dialog_title": "VINZZ MODS UNDER",
+        "dialog_message": "VINZZ MODS EXPIRED CLICK",
+        "download_button": {
+            "text": "Download Update",
+            "link": "https://whatsapp.com/channel/0029Vb5p6sSEwEk4g5JF3I3I"
+        },
+        "FFMainActivityX": [
+            {
+                "text": "Join Channel",
+                "link": "https://whatsapp.com/channel/0029Vb5p6sSEwEk4g5JF3I3I",
+                "enabled": true
+            },
+            {
+                "text": "Join Channel 2",
+                "link": "https://whatsapp.com/channel/0029Vb5p6sSEwEk4g5JF3I3I",
+                "enabled": true
+            },
+            {
+                "text": "Join Channel 3",
+                "link": "https://whatsapp.com/channel/0029Vb5p6sSEwEk4g5JF3I3I",
+                "enabled": false
+            },
+            {
+                "text": "Support Group",
+                "link": "https://whatsapp.com/channel/0029Vb5p6sSEwEk4g5JF3I3I",
+                "enabled": false
+            },
+            {
+                "text": "Updates Channel",
+                "link": "https://whatsapp.com/channel/0029Vb5p6sSEwEk4g5JF3I3I",
+                "enabled": false
+            }
+        ],
+        "exit_button": "Exit App",
+        "colors": {
+            "primary": "#00ff00",
+            "background": "#0000ff",
+            "text": "#ff00ff"
+        },
+        "analytics": {
+            "total_checks": 40155,
+            "button_clicks": {
+                "download": 4134,
+                "FFMainActivityLcom": 2474,
+                "telegram2": 0,
+                "telegram3": 0,
+                "telegram4": 0,
+                "telegram5": 0,
+                "exit": 107
+            },
+            "last_check": "2025-10-25 10:30:42"
+        }
+    }
+}
